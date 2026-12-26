@@ -24,13 +24,6 @@
       };
 
       home.packages = with pkgs; [
-      	neovim
-      	librewolf
-        gitleaks
-      	ripgrep
-      	nil
-      	nixpkgs-fmt
-	      nodejs
-      	gcc
+
       ];	
   }
