@@ -1,0 +1,15 @@
+result
+result-*
+
+*.pem
+*.key
+*.env
+*.log
+*.db
+*.ldb
+*.sqlite
+.config/gh/
+.config/VirtualBox/
+.config/vesktop/
+.cache/
+.env
