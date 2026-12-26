@@ -10,6 +10,13 @@
       programs.git.settings.credential."https://github.com".helper = "!gh auth git-credential";
       home.stateVersion = "25.05";
      
+  {
+    xdg.configFile = {
+      "kitty".source = ../dotfiles/kitty;
+      "quickshell".source = ../dotfiles/quickshell;
+      "nvim".source = ../dotfiles/nvim;
+      "hypr".source = ../dotfiles/hypr;
+
       programs.bash = {
 	  enable = true;
 	  shellAliases = {

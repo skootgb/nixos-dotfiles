@@ -1,7 +1,7 @@
 { pkgs, lib, inputs, config, ... }:
 
 {
-  enivronment.systemPackages = with pkgs; [
+  environment.systemPackages = with pkgs; [
     git
     curl
     neovim

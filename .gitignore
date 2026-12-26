@@ -8,6 +8,7 @@ result-*
 *.db
 *.ldb
 *.sqlite
+
 .config/gh/
 .config/VirtualBox/
 .config/vesktop/
