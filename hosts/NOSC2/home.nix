@@ -10,18 +10,19 @@
       programs.git.settings.credential."https://github.com".helper = "!gh auth git-credential";
       home.stateVersion = "25.05";
      
-  {
     xdg.configFile = {
-      "kitty".source = ../dotfiles/kitty;
-      "quickshell".source = ../dotfiles/quickshell;
-      "nvim".source = ../dotfiles/nvim;
-      "hypr".source = ../dotfiles/hypr;
+      "kitty".source = ./dotfiles/kitty;
+      "quickshell".source = ./dotfiles/quickshell;
+      "nvim".source = ./dotfiles/nvim;
+      "hypr".source = ./dotfiles/hypr;
+    };
 
       programs.bash = {
 	  enable = true;
 	  shellAliases = {
 	      hypr = "start-hyprland";
 	      rebuild = "sudo nixos-rebuild switch --flake";
+        update = "git -C ~/nixos-dotfiles pull --ff-only origin main || return 1";
 	  };	  
       };
 
@@ -32,5 +33,5 @@
 
       home.packages = with pkgs; [
 
-      ];	
-  }
+      ];	 
+}

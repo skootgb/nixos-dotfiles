@@ -19,6 +19,7 @@
     rustfmt
     btop
     prettierd
+    librewolf
     hyprpaper
     inputs.rose-pine-hyprcursor.packages.${pkgs.system}.default
     pywal
