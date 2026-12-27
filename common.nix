@@ -7,6 +7,7 @@
     neovim
     wl-clipboard
     gitleaks
+    firefox
     python3
     yazi
     nautilus
