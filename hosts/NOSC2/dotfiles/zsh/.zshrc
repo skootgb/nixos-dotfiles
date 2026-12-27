@@ -15,11 +15,6 @@ source ~/.p10k.zsh
 # To customize prompt, run `p10k configure` or edit ~/.p10k.zsh.
 [[ ! -f ~/.p10k.zsh ]] || source ~/.p10k.zsh
 
-update() {
-  git -C ~/nixos-dotfiles pull --ff-only origin main || return 1
-  sudo nixos-rebuild switch --flake ~/nixos-dotfiles
-}
-
 ZSH_HIGHLIGHT_STYLES[builtin]='fg=#ADC4AE'
 ZSH_HIGHLIGHT_STYLES[command]='fg=#ADC4AE'
 ZSH_HIGHLIGHT_STYLES[alias]='fg=#ADC4AE'

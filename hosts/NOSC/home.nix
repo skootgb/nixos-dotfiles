@@ -22,7 +22,7 @@
 	  enable = true;
 	  shellAliases = {
 	      hypr = "start-hyprland";
-	      rebuild = "sudo nixos-rebuild switch --flake";
+	      rebuild = "sudo nixos-rebuild switch --flake ~/nixos-dotfiles#NOSC2";
         update = "git -C ~/nixos-dotfiles pull --ff-only origin main || return 1";
 	  };	  
       };

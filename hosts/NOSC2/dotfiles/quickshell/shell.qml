@@ -145,10 +145,12 @@ PanelWindow {
 
     Text {
       visible: battery.isLaptopBattery
-      text: percent >= 75 ? ""
+      text  : percent >= 95 ? ""
+            : percent > 75 ? ""
             : percent > 37 ? ""
             : percent <= 37 ? ""
             : ""
+
       color: "#E1EAF5"
       font.family: "JetBrainsMono Nerd Font"
       font.pixelSize: 14
